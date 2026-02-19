@@ -7,6 +7,9 @@ __pycache__/
 # Generated files
 backend/nyc_taxi.db
 backend/cleaning_log.txt
+backend/logs/
+backend/processed/
 
 # Large data files (download separately)
 data/*.parquet
+data/*.csv
